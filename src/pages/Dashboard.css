@@ -1,0 +1,39 @@
+.page-title {
+  font-size: 26px;
+  margin-bottom: 5px;
+}
+
+.page-subtitle {
+  color: #64748b;
+  margin-bottom: 25px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.stat-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.stat-icon {
+  font-size: 28px;
+}
+
+.stat-info h4 {
+  font-size: 14px;
+  color: #475569;
+}
+
+.stat-info p {
+  font-size: 20px;
+  font-weight: bold;
+}
